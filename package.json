@@ -1,0 +1,23 @@
+{
+  "name": "scrapper-udttovef",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/XcarlosX20/usdttovef#readme",
+  "bugs": {
+    "url": "https://github.com/XcarlosX20/usdttovef/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/XcarlosX20/usdttovef.git"
+  },
+  "license": "ISC",
+  "author": "Carlos Sierra",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.13.2"
+  }
+}
